@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware Projekty | ZdeHav</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo">ZdeHav<span>.cz</span></a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Domů</a>
+                <a href="index.html#projects">Služby</a>
+                <a href="index.html#terminal">Terminál</a>
+                <button id="themeToggle" class="btn btn-secondary">Theme: PCB Green</button>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container project-page-content">
+        <!-- Project 1: ZdeHav CAN Toolhead PCB -->
+        <section class="project-detail" id="pcb">
+            <div class="project-header" data-reveal>
+                <h2 class="section-title">ZdeHav CAN Toolhead PCB</h2>
+                <p class="subtitle">Klipper CAN toolhead board — STM32G0B1CBT6 + TMC2209</p>
+            </div>
+
+            <div class="project-grid">
+                <div class="project-info" data-reveal>
+                    <p>Vlastní návrh toolhead desky pro 3D tiskárny s Klipperem. Deska komunikuje přes CAN bus a je
+                        navržena pro přímou montáž na tiskovou hlavu.</p>
+
+                    <h3>Klíčové vlastnosti</h3>
+                    <ul>
+                        <li><strong>CAN bus:</strong> SN65HVD230, 120 Ω terminátor, slope-control.</li>
+                        <li><strong>TMC2209:</strong> UART řízení, StealthChop/SpreadCycle.</li>
+                        <li><strong>Senzory:</strong> 3× ADC vstupy pro termistory.</li>
+                        <li><strong>Výstupy:</strong> PWM pro Hotend a Fan, NeoPixel (WS2812B), Piezo buzzer.</li>
+                    </ul>
+
+                    <div class="specs-table-wrapper">
+                        <table class="specs-table">
+                            <tr>
+                                <td>MCU</td>
+                                <td>STM32G0B1CBT6 (64 MHz)</td>
+                            </tr>
+                            <tr>
+                                <td>CAN Transceiver</td>
+                                <td>SN65HVD230</td>
+                            </tr>
+                            <tr>
+                                <td>Driver</td>
+                                <td>TMC2209 (UART)</td>
+                            </tr>
+                            <tr>
+                                <td>PCB</td>
+                                <td>4-vrstvá</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <a href="https://github.com/iZboxo/ZdeHav-Changer-PCB" target="_blank"
+                        class="btn btn-primary">GitHub Repozitář</a>
+                </div>
+
+                <div class="project-gallery" data-reveal>
+                    <div class="gallery-item main-img">
+                        <img src="assets/projects/pcb_1.png" alt="PCB Render 1">
+                    </div>
+                    <div class="gallery-sub">
+                        <img src="assets/projects/pcb_2.png" alt="PCB Render 2">
+                        <img src="assets/projects/pcb_3.png" alt="PCB Schematic">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="separator">
+
+        <!-- Project 2: ZdeHav Magnetic Toolchanger -->
+        <section class="project-detail" id="changer">
+            <div class="project-header" data-reveal>
+                <h2 class="section-title">ZdeHav Magnetic Toolchanger</h2>
+                <p class="subtitle">Magnetický tool-changing systém pro 3D tiskárny</p>
+            </div>
+
+            <div class="project-grid reverse">
+                <div class="project-gallery" data-reveal>
+                    <div class="gallery-item main-img">
+                        <img src="assets/projects/changer_1.png" alt="Toolchanger Render">
+                    </div>
+                    <div class="gallery-sub">
+                        <img src="assets/projects/changer_2.png" alt="Fyzické foto 1">
+                        <img src="assets/projects/changer_3.png" alt="Fyzické foto 2">
+                    </div>
+                </div>
+
+                <div class="project-info" data-reveal>
+                    <p>Kinematický toolchanger využívající magnetické spojení a tříbodové uložení. Navrženo pro
+                        maximální opakovatelnost a spolehlivost.</p>
+
+                    <h3>Princip fungování</h3>
+                    <ul>
+                        <li><strong>Kinematické spojení:</strong> Tříbodový kontakt (3× klobouková matice + 3×
+                            standardní matice) zajišťuje přesné samostředění.</li>
+                        <li><strong>Magnetická retence:</strong> Výkonné neodymové magnety drží hlavu pevně během tisku
+                            i v docku.</li>
+                        <li><strong>Kompatibilita:</strong> Optimalizováno pro Bambu Lab X1C Hotend a Bondtech-style
+                            gears.</li>
+                    </ul>
+
+                    <div class="specs-table-wrapper">
+                        <table class="specs-table">
+                            <tr>
+                                <td>Hotend</td>
+                                <td>Bambu Lab X1C</td>
+                            </tr>
+                            <tr>
+                                <td>Extruder</td>
+                                <td>Bondtech dual-drive gears</td>
+                            </tr>
+                            <tr>
+                                <td>Motor</td>
+                                <td>NEMA 14 stepper</td>
+                            </tr>
+                            <tr>
+                                <td>Retence</td>
+                                <td>Neodymové magnety</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <a href="https://github.com/iZboxo/ZdeHav-Changer" target="_blank" class="btn btn-primary">GitHub
+                        Repozitář</a>
+                </div>
+            </div>
+        </section>
+        <hr class="separator">
+
+        <!-- Project 3: CD-ROM 3D Printer -->
+        <section class="project-detail" id="cdrom">
+            <div class="project-header" data-reveal>
+                <h2 class="section-title">CD-ROM 3D Printer</h2>
+                <p class="subtitle">Vlastní vývoj parametrické tiskárny ze starých mechanik</p>
+            </div>
+
+            <div class="project-grid">
+                <div class="project-info" data-reveal>
+                    <p>Projekt inspirovaný YouTube návody, který jsem se rozhodl posunout na vyšší úroveň. Místo tavné
+                        pistole a špalíků jsem zvolil precizní konstrukci, která mě naučila detailně pochopit princip 3D
+                        tisku.</p>
+                    <p>Celý projekt je navržen parametricky ve <strong>Fusion 360</strong>, takže stačí změnit pár
+                        rozměrů a konstrukce se přizpůsobí rozměrům vaší konkrétní CD-ROM mechaniky.</p>
+
+                    <h3>Technická specifikace</h3>
+                    <ul class="specs-list">
+                        <li><strong>Řídící jednotka:</strong> Arduino Mega 2560 + RAMPS 1.4</li>
+                        <li><strong>Drivery:</strong> 4x A4988</li>
+                        <li><strong>Hotend:</strong> Creality MK8</li>
+                        <li><strong>Senzory:</strong> 3x P.I.N.D.A.</li>
+                        <li><strong>Vyhřívaná podložka:</strong> Silikonový pad, kuprexitový základ na laseru</li>
+                    </ul>
+
+                    <div class="specs-table-wrapper">
+                        <table class="specs-table">
+                            <tr>
+                                <td>Motor</td>
+                                <td>3x DC Step (CD-ROM)</td>
+                            </tr>
+                            <tr>
+                                <td>Napájení</td>
+                                <td>12V 60W Zdroj</td>
+                            </tr>
+                            <tr>
+                                <td>Konstrukce</td>
+                                <td>Laser-cut / CNC / Parametric</td>
+                            </tr>
+                            <tr>
+                                <td>Platforma</td>
+                                <td>Fusion 360 (F3Z)</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <a href="https://www.printables.com/model/876469-cd-rom-3d-printer" target="_blank"
+                        class="btn btn-primary">Stáhnout na Printables</a>
+                </div>
+
+                <div class="project-gallery" data-reveal>
+                    <div class="gallery-item main-img">
+                        <img src="hero_background.jpg" alt="CD-ROM 3D Printer">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="index.html">Domů</a>
+                <a href="https://servis3dtiskaren.cz" target="_blank">servis3dtiskaren.cz</a>
+                <a href="https://github.com/iZboxo" target="_blank">GitHub</a>
+            </div>
+            <p class="copyright">&copy; 2026 ZdeHav. Všechny projekty jsou Open-Source.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

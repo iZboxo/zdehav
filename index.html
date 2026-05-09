@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZdeHav | Student & Vývojář</title>
+    <meta name="description"
+        content="Osobní web studenta a technického nadšence zaměřeného na elektroniku, 3D tisk a vývoj hardwaru.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">ZdeHav<span>_</span></div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Domů</a>
+                <a href="index.html#projects">Služby</a>
+                <a href="index.html#terminal">Terminál</a>
+                <button id="themeToggle" class="btn btn-secondary">Theme: PCB Green</button>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content-wrapper">
+            <div class="hero-content">
+                <h1 data-reveal>Mechanik-elektronik<br><span>& Vývojář</span></h1>
+                <p data-reveal>Navrhuji PCB, oživuji Klipper na vlastních deskách a stavím tiskárny.
+                </p>
+                <div class="cta-group" data-reveal>
+                    <a href="projects.html" class="btn btn-primary">Hardware Projekty</a>
+                    <a href="#projects" class="btn btn-secondary">Služby</a>
+                    <a href="#contact" class="btn btn-secondary">Kontakt</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="top-projects" class="container">
+        <h2 class="section-title" data-reveal>Top <span>Projekty</span></h2>
+        <div class="projects-visual-grid">
+            <a href="projects.html#pcb" class="visual-project-card" data-reveal>
+                <img src="assets/projects/pcb_1.png" alt="ZdeHav CAN PCB">
+                <div class="project-overlay">
+                    <h3>ZdeHav CAN PCB</h3>
+                    <p>CAN bus kontroler pro toolhead</p>
+                </div>
+            </a>
+
+            <a href="projects.html#changer" class="visual-project-card" data-reveal>
+                <img src="assets/projects/changer_1.png" alt="Magnetic Toolchanger">
+                <div class="project-overlay">
+                    <h3>Magnetic Toolchanger</h3>
+                    <p>Kinematický systém pro výměnu nástrojů</p>
+                </div>
+            </a>
+
+            <a href="projects.html#cdrom" class="visual-project-card" data-reveal>
+                <img src="hero_background.jpg" alt="CD-ROM 3D Printer">
+                <div class="project-overlay">
+                    <h3>CD-ROM 3D Printer</h3>
+                    <p>3D tiskárna ze starých mechanik</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title" data-reveal>Moje projekty a služby</h2>
+        <div class="projects-grid">
+            <div class="project-card" data-reveal>
+                <h3>ZdeHavCANdesignTCHG</h3>
+                <p>Detailní návrh 4vrstvého CAN bus kontroleru pro toolhead. Postaveno na STM32G0B1CBT6 s drivery
+                    TMC2209 a transceiverem SN65HVD230 v KiCadu.</p>
+                <div class="tags">
+                    <span class="tag">KiCad</span>
+                    <span class="tag">STM32</span>
+                    <span class="tag">CAN Bus</span>
+                    <span class="tag">4-Layer PCB</span>
+                </div>
+            </div>
+            <div class="project-card" data-reveal>
+                <h3>Servis3dtiskaren.cz</h3>
+                <p>Profesionální servis a upgrady. Aktuálně pracuji na integraci Bondtech INDX systému na Prusa Core
+                    One.</p>
+                <div class="tags">
+                    <span class="tag">Prusa</span>
+                    <span class="tag">Bondtech</span>
+                    <span class="tag">IDEX</span>
+                    <span class="tag">Service</span>
+                </div>
+            </div>
+            <div class="project-card" data-reveal>
+                <h3>Vlastní CoreXY tiskárna</h3>
+                <p>Stavba unikátní tiskárny se segmentovaným vyhřívaným ložem. Obsahuje 9 nezávislých zón (3x3 grid,
+                    90x90 mm každá) pro maximální efektivitu.</p>
+                <div class="tags">
+                    <span class="tag">CoreXY</span>
+                    <span class="tag">Heated Bed</span>
+                    <span class="tag">Hardware Design</span>
+                </div>
+            </div>
+            <div class="project-card" data-reveal>
+                <h3>Ladění a firmware</h3>
+                <p>Flashování Black Magic Probe na BlackPill (STM32F411CE) pro efektivní debug. Řešení výkonových
+                    MOSFETů (IRLR7843TRPBF) a Klipper konfigurací.</p>
+                <div class="tags">
+                    <span class="tag">Klipper</span>
+                    <span class="tag">Black Magic Probe</span>
+                    <span class="tag">Firmware</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title" data-reveal>Činnost & Zkušenosti</h2>
+        <div class="skills-container">
+            <div class="skill-category" data-reveal>
+                <h4>Elektronika</h4>
+                <ul class="skill-list">
+                    <li>KiCad PCB Design <span>Advanced</span></li>
+                    <li>STM32 Programming <span>C/C++</span></li>
+                    <li>CAN Bus Protocols <span>Hardware</span></li>
+                    <li>Klipper Firmware <span>Custom</span></li>
+                </ul>
+            </div>
+            <div class="skill-category" data-reveal>
+                <h4>3D tisk</h4>
+                <ul class="skill-list">
+                    <li>Diagnostika závad <span>Expert</span></li>
+                    <li>HW Upgrady <span>Bondtech/E3D</span></li>
+                    <li>CoreXY Kinematika <span>Building</span></li>
+                    <li>Klipper Optimization <span>Tuning</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="terminal" class="container">
+        <h2 class="section-title" data-reveal>Terminál</h2>
+        <p style="color: var(--text-dim); margin-bottom: 2rem;">Napiš help a zjisti co umí!</p>
+        <div class="terminal-wrapper" id="terminalTrigger" data-reveal>
+            <div class="terminal-header">
+                <div class="terminal-controls">
+                    <div class="dot red"></div>
+                    <div class="dot yellow"></div>
+                    <div class="dot green"></div>
+                </div>
+                <div class="terminal-title">zdehav@izhome:~/canbus_tools</div>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+                <div class="terminal-line">Welcome to ZdeHav OS (Debian based)</div>
+                <div class="terminal-line">Type 'help' to see available commands.</div>
+                <div id="terminalHistory"></div>
+                <div class="input-line">
+                    <span class="prompt">zdehav@izhome:~$</span>
+                    <input type="text" id="terminalInput" spellcheck="false" autocomplete="off">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container contact-section">
+        <h2 class="section-title" data-reveal><span>Kontakt</span></h2>
+        <p class="subtitle" data-reveal>Máte dotaz nebo zájem o spolupráci? Tady mě najdete.</p>
+
+        <div class="contact-grid">
+            <a href="mailto:havlat@zdehav.cz" class="contact-card" data-reveal>
+                <div class="contact-icon">✉</div>
+                <h3>E-mail</h3>
+                <p>havlat@zdehav.cz</p>
+                <span class="btn btn-secondary">Napsat zprávu</span>
+            </a>
+
+            <a href="https://github.com/iZboxo" target="_blank" class="contact-card" data-reveal>
+                <div class="contact-icon">Github</div>
+                <h3>GitHub</h3>
+                <p>Moje open-source projekty</p>
+                <span class="btn btn-secondary">Prozkoumat kód</span>
+            </a>
+
+            <a href="https://servis3dtiskaren.cz" target="_blank" class="contact-card" data-reveal>
+                <div class="contact-icon">⚙</div>
+                <h3>Servis 3D tiskáren</h3>
+                <p>Profesionální opravy a upgrady</p>
+                <span class="btn btn-secondary">Navštívit web</span>
+            </a>
+            <a href="https://x.com/imzdehav" target="_blank" class="contact-card" data-reveal>
+                <div class="contact-icon">𝕏</div>
+                <h3>Twitter (X)</h3>
+                <p>Novinky a postřehy</p>
+                <span class="btn btn-secondary">Sledovat</span>
+            </a>
+
+            <a href="https://www.instagram.com/imzdehav" target="_blank" class="contact-card" data-reveal>
+                <div class="contact-icon" style="font-size: 1.8rem; font-weight: 800;">IG</div>
+                <h3>Instagram</h3>
+                <p>Fotky z dílny a tisku</p>
+                <span class="btn btn-secondary">Sledovat</span>
+            </a>
+
+            <a href="#" target="_blank" class="contact-card" data-reveal>
+                <div class="contact-icon" style="font-size: 1.8rem; font-weight: 800;">in</div>
+                <h3>LinkedIn</h3>
+                <p>Profesní spojení</p>
+                <span class="btn btn-secondary">Propojit se</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="copyright">&copy; 2026 ZdeHav. Všechny projekty jsou k dispozici na GitHubu.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
